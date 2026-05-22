@@ -1,0 +1,10 @@
+{
+  "nodePath": "/home/patrick/.nvm/versions/node/v25.9.0/bin/node",
+  "scriptPath": "/home/patrick/github.com/davidsneighbour/notes/.obsidian/plugins/obsidian-screenshot-link/screenshot-cli.js",
+  "outputDir": "assets/screenshots",
+  "width": 1800,
+  "height": 900,
+  "format": "png",
+  "quality": 90,
+  "altTemplate": "Screenshot of {hostname}"
+}

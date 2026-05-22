@@ -1,0 +1,10 @@
+{
+  "id": "obsidian-screenshot-link",
+  "name": "Screenshot Link",
+  "version": "0.1.0",
+  "minAppVersion": "1.5.0",
+  "description": "Right-click a link → Create screenshot → Inserts image after the link.",
+  "author": "Patrick Kollitsch (David's Neighbour)",
+  "authorUrl": "https://kollitsch.dev/",
+  "isDesktopOnly": true
+}
